@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<!-- ============================================================
+     HEAD — Métadonnées (invisible pour l'utilisateur)
+     ============================================================ -->
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO de base -->
+  <meta name="description" content="Description de votre site vitrine en 150-160 caractères." />
+  <meta name="author" content="Nom de l'entreprise ou du développeur" />
+
+  <!-- Open Graph (aperçu sur réseaux sociaux) -->
+  <meta property="og:title" content="Journey" />
+  <meta property="og:description" content="Des destinations d'execption, des souvenirs pour la vie " />
+  <meta property="og:image" content="logo.png" />
+  <meta property="og:url" content="https://www.Journey.com" />
+  <meta property="og:type" content="website" />
+
+  <title>Journey</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet" />
+  <!-- Feuille de style principale -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="favicon_pack/favicon.png" type="image/png" />
+</head>
+
+<!-- ============================================================
+     BODY — Contenu visible
+     ============================================================ -->
+<body>
+
+  <!-- ==========================================================
+       HEADER — En-tête : Logo + Navigation principale
+       ========================================================== -->
+  <header>
+  <div class="conteneur flex-entre">
+  <a href="#hero" aria-label="Retour à l'accueil">
+    <img src="logo.png" alt="Logo Journey" width="160" height="48" />
+  </a>
+
+  <nav aria-label="Navigation principale">
+    <ul>
+      <li><a href="#hero">Accueil</a></li>
+      <li><a href="#destinations">Destinations</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">À propos</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Bouton hamburger mobile -->
+  <button class="hamburger" id="hamburger" aria-label="Ouvrir le menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+</header>
+
+<main>
+
+  <section id="hero" aria-labelledby="hero-titre">
+    <div class="hero-contenu">
+      <h1 id="hero-titre">Journey — Des destinations d'exception, des souvenirs pour la vie</h1>
+      <p>Louez la maison de vos rêves, dormez dans les meilleurs hôtels au meilleur prix et explorez chaque pays avec des guides locaux passionnés.</p>
+      <div class="hero-boutons">
+        <a href="#destinations" class="btn btn-primaire">Explorer les destinations</a>
+        <a href="#contact" class="btn btn-contour">Nous contacter</a>
+      </div>
+    </div>
+    </div> 
+  </section>
+  <!-- --------------------------------------------------------
+     SECTION DESTINATIONS — Les destinations phares
+     -------------------------------------------------------- -->
+<section id="destinations" aria-labelledby="destinations-titre">
+  <div class="conteneur">
+
+    <div class="titre-section">
+      <h2 id="destinations-titre">Nos destinations phares</h2>
+      <p>De l'Asie à l'Amérique latine, découvrez les destinations que nos voyageurs adorent.</p>
+    </div>
+
+    <div class="grille">
+
+      <article class="carte-destination">
+        <img
+          src="asset/images/destinations/destinations-1.jpg"
+          alt="Vietnam"
+          width="600"
+          height="400"
+          loading="lazy"
+        />
+        <div class="carte-destination-contenu">
+          <h3>Golden Bridge Vietnam</h3>
+          <p>Ce pont saisissant est l'un des endroits les plus photographiés de Da Nang, situé dans les collines de Ba Na. Ce pont d'or de plus de 2 mètres de long </p>
+          <a href="#contact" class="btn btn-primaire">Réserver</a>
+        </div>
+      </article>
+
+      <article class="carte-destination">
+        <img
+          src="asset/images/destinations/destinations-2.jpg"
+          alt="Grèce"
+          width="600"
+          height="400"
+          loading="lazy"
+        />
+        <div class="carte-destination-contenu">
+          <h3>Grèce</h3>
+          <p>Bercé de toute part par les flots du bleu profond de la Méditerranée, entre la mer Égée au Nord et la mer de Crète au Sud, Santorin (ou Santorini, c’est pareil) est un des archipels les plus ensoleillés des Cyclades.</p>
+          <a href="#contact" class="btn btn-primaire">Réserver</a>
+        </div>
+      </article>
+
+      <article class="carte-destination">
+        <img
+          src="asset/images/destinations/destinations-3.jpg"
+          alt="Les Maldives "
+          width="600"
+          height="400"
+          loading="lazy"
+        />
+        <div class="carte-destination-contenu">
+          <h3>Les Maldives</h3>
+          <p>Les Maldives, une destination de rêve pour ceux qui aiment les îles paradisiaques ! </p>
+          <a href="#contact" class="btn btn-primaire">Réserver</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+    <!-- --------------------------------------------------------
+         SECTION SERVICES — Vos prestations
+         -------------------------------------------------------- -->
+   <section id="services" aria-labelledby="services-titre">
+  <div class="conteneur">
+
+    <div class="titre-section">
+      <h2 id="services-titre">Nos services</h2>
+      <p>Tout ce dont vous avez besoin pour un voyage parfait, au meilleur prix.</p>
+    </div>
+
+    <div class="grille">
+
+      <article class="carte">
+        <img
+          src="asset/images/services/location.jpg"
+          alt="Location de maisons dans le monde entier"
+          width="400"
+          height="300"
+          loading="lazy"
+        />
+        <h3>Location de maisons</h3>
+        <p>Trouvez la maison idéale pour votre séjour parmi des milliers de propriétés sélectionnées aux quatre coins du monde.</p>
+      </article>
+
+      <article class="carte">
+        <img
+          src="asset/images/services/hotel.jpg"
+          alt="Hôtels à prix défiant toute concurrence"
+          width="400"
+          height="300"
+          loading="lazy"
+        />
+        <h3>Hôtels à prix imbattables</h3>
+        <p>Accédez aux meilleurs hôtels du monde à des tarifs négociés, adaptés à tous les budgets pour des vacances inoubliables.</p>
+      </article>
+
+      <article class="carte">
+        <img
+          src="asset/images/services/visite.jpg"
+          alt="Visites touristiques avec guides locaux"
+          width="400"
+          height="300"
+          loading="lazy"
+        />
+        <h3>Visites avec guides locaux</h3>
+        <p>Explorez chaque destination avec des guides locaux passionnés qui vous feront découvrir les secrets les mieux gardés.</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+<!-- --------------------------------------------------------
+                            SECTION ABOUT 
+         -------------------------------------------------------- -->
+<section id="about" aria-labelledby="about-titre">
+  <div class="conteneur">
+
+    <div class="about-grille">
+
+      <figure>
+        <img
+          src="asset/images/about/équipe.jpg"
+          alt="L'équipe Journey en action"
+          width="600"
+          height="400"
+          loading="lazy"
+        />
+        <figcaption>L'équipe Journey — passionnés de voyage depuis 2018</figcaption>
+      </figure>
+
+      <div class="about-texte">
+        <h2 id="about-titre">À propos de Journey</h2>
+        <p>Journey est née d'une passion simple : rendre le voyage accessible à tous. Depuis 2018, nous aidons des milliers de voyageurs à trouver les meilleures maisons, les hôtels les plus abordables et les expériences locales les plus authentiques.</p>
+        <p>Notre mission est de vous connecter au monde — pas comme un touriste, mais comme un vrai explorateur.</p>
+
+        <address>
+          <p>📍 123 Avenue des Voyageurs, Cotonou, Bénin</p>
+          <p>📞 <a href="tel:+22901000000">+229 01 00 00 00</a></p>
+          <p>✉ <a href="mailto:contact@journey.bj">contact@journey.bj</a></p>
+        </address>
+      </div>
+
+    </div>
+  </div>
+</section>
+    <!-- --------------------------------------------------------
+         SECTION CONTACT — Coordonnées
+         -------------------------------------------------------- -->
+    <section id="contact" aria-labelledby="contact-titre">
+  <div class="conteneur">
+
+    <div class="titre-section">
+      <h2 id="contact-titre">Contactez-nous</h2>
+      <p>Une question, un projet de voyage ? Notre équipe vous répond sous 24h.</p>
+    </div>
+
+    <div class="grille-contact">
+
+      <!-- Formulaire -->
+      <form class="formulaire-contact" novalidate>
+
+        <div class="champ">
+          <label for="nom">Nom complet *</label>
+          <input
+            type="text"
+            id="nom"
+            name="nom"
+            placeholder="Jean Dupont"
+            required
+            autocomplete="name"
+          />
+        </div>
+
+        <div class="champ">
+          <label for="email">Adresse e-mail *</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="jean@exemple.com"
+            required
+            autocomplete="email"
+          />
+        </div>
+
+        <div class="champ">
+          <label for="telephone">Téléphone</label>
+          <input
+            type="tel"
+            id="telephone"
+            name="telephone"
+            placeholder="+229 01 00 00 00"
+            autocomplete="tel"
+          />
+        </div>
+
+        <div class="champ">
+          <label for="destination">Destination souhaitée</label>
+          <input
+            type="text"
+            id="destination"
+            name="destination"
+            placeholder="Bali, Maldives, Grèce..."
+          />
+        </div>
+
+        <div class="champ">
+          <label for="message">Message *</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="5"
+            placeholder="Décrivez votre projet de voyage..."
+            required
+          ></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primaire">
+          Envoyer ma demande
+        </button>
+
+      </form>
+
+      <!-- Coordonnées -->
+      <div class="contact-info">
+
+        <div class="contact-info-bloc">
+          <h3>Notre agence</h3>
+          <address>
+            <p>📍 123 Avenue des Voyageurs<br>Cotonou, Bénin</p>
+            <p>📞 <a href="tel:+22901000000">+229 01 00 00 00</a></p>
+            <p>✉ <a href="mailto:contact@journey.bj">contact@journey.bj</a></p>
+            <p>🕐 Lundi–Vendredi, 8h–18h</p>
+          </address>
+        </div>
+
+        <div class="contact-info-bloc">
+          <h3>Suivez-nous</h3>
+          <nav aria-label="Réseaux sociaux">
+            <ul class="reseaux">
+              <li><a href="#" aria-label="Facebook Journey">Facebook</a></li>
+              <li><a href="#" aria-label="Instagram Journey">Instagram</a></li>
+              <li><a href="#" aria-label="LinkedIn Journey">LinkedIn</a></li>
+            </ul>
+          </nav>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+</main>
+<script src="main.js"></script>
+</body>
+
+
+  <!-- ==========================================================
+       FOOTER — Pied de page
+       ========================================================== -->
+  <footer>
+  <div class="conteneur">
+
+    <div class="footer-grille">
+
+      <div class="footer-brand">
+        <img src="logo.png" alt="Logo Journey" height="40" width="auto" />
+        <p>Des destinations d'exception, des souvenirs pour la vie.</p>
+      </div>
+
+      <nav aria-label="Liens du site">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#hero">Accueil</a></li>
+          <li><a href="#destinations">Destinations</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">À propos</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <nav aria-label="Réseaux sociaux">
+        <h4>Suivez-nous</h4>
+        <ul>
+          <li><a href="#" rel="noopener noreferrer">Facebook</a></li>
+          <li><a href="#" rel="noopener noreferrer">Instagram</a></li>
+          <li><a href="#" rel="noopener noreferrer">LinkedIn</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-legal">
+        <h4>Légal</h4>
+        <ul>
+          <li><a href="#">Mentions légales</a></li>
+          <li><a href="#">Politique de confidentialité</a></li>
+          <li><a href="#">CGU</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bas">
+      <p>&copy; <span id="annee"></span> Journey. Tous droits réservés.</p>
+    </div>
+
+  </div>
+</footer>
